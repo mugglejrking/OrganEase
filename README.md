@@ -41,6 +41,8 @@ The application is built using the MERN stack and includes secure authentication
 - Mongoose
 
 ## 📂 Project Structure
+
+```text
 OrganEase/
 │
 ├── frontend/
@@ -57,32 +59,3 @@ OrganEase/
 │   └── package.json
 │
 └── README.md
-
-
-🌱 Future Improvements
-Some potential improvements include:
--Improved dashboard analytics
--Advanced search and filtering
--Pagination for large datasets
--Improved error handling
--Automated testing
--Docker-based deployment
--CI/CD integration
-
-📌 Learning Outcomes
-Through this project, I gained practical experience with:
--Full-stack web application development
--React.js
--Node.js and Express.js
--REST API development
--MongoDB and Mongoose
--Authentication and authorization
--JWT
--Git and GitHub
--API integration
--File handling
--Email services
-
-👨‍💻 Author
-Akhilesh Bajpai
-Full-Stack Developer | React.js | Node.js | Express.js | MongoDB | SQL
